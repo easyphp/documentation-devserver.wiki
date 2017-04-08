@@ -1,7 +1,7 @@
 ## Getting Started
 
 ### Download Devserver
-Download `Devserver` from the website : [<img src="http://www.easyphp.org/documentation/download.png" align="middle">](http://www.easyphp.org/easyphp-devserver.php)
+Download `Devserver` from the website : [<img src="http://www.easyphp.org/documentation/download.png" align="top">](http://www.easyphp.org/easyphp-devserver.php)
 
 ### Install
 * double-click on the downloaded executable
