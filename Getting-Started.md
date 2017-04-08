@@ -8,6 +8,7 @@ Download `Devserver` from the website : [download](http://www.easyphp.org/easyph
 * select an installation folder and follow the instructions
 
 ### Post install
+![](http://www.easyphp.org/documentation/getting-started_01.png)
 * a shortcut to `Devserver` is created on your desktop
 * use this shortcut to launch `Devserver`(or go to the install folder and click on "run-devserver.exe")
 * when `Devserver` is launched, an icon appears in the [Notification Area](https://en.wikipedia.org/wiki/Notification_area) (next to the clock) - if you don't see the icon, click on "Show hidden icons" and move the icon next to the clock.
