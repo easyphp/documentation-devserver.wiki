@@ -1,13 +1,13 @@
 ## Getting Started
 
-### Download Devserver
+### 1. Download Devserver
 Download `Devserver` : [<img src="http://www.easyphp.org/documentation/download.png" align="top">](http://www.easyphp.org/easyphp-devserver.php)
 
-### Install
+### 2. Install
 * double-click on the downloaded executable
 * select an installation folder and follow the instructions
 
-### Post install
+### 3. Post install
 * a shortcut to `Devserver` is created on your desktop <img src="http://www.easyphp.org/documentation/getting-started_01.png" align="middle">
 * use this shortcut to launch `Devserver` (or go to the install folder and click on "run-devserver.exe")
 * when `Devserver` is launched, an icon appears in the [Notification Area](https://en.wikipedia.org/wiki/Notification_area) (next to the clock) - if you don't see the icon, click on <kbd>Show hidden icons</kbd> and move the icon next to the clock.
@@ -15,7 +15,7 @@ Download `Devserver` : [<img src="http://www.easyphp.org/documentation/download.
 
 <p align="center"><img src="http://www.easyphp.org/documentation/getting-started_02.png"> or <img src="http://www.easyphp.org/documentation/getting-started_03.png"></p>
 
-### Start HTTP Server
+### 4. Start HTTP Server
 Two ways : 
 * right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **HTTP SERVER** click on <kbd>start</kbd>
 <p align="center"><img src="http://www.easyphp.org/documentation/getting-started_05.png"></p>
@@ -24,10 +24,10 @@ Two ways :
 
 <p align="center"><img src="http://www.easyphp.org/documentation/getting-started_04.png"></p>
 
-### Start Database Server
+### 5. Start Database Server
 Two ways : 
 * right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **DB SERVER** click on <kbd>start</kbd>
 * if you don't need to open the Dashboard, click on <kbd>Servers</kbd> > <kbd>Start / Restart Database Server</kbd> or <kbd>Start / Restart All Servers</kbd> (with this option the http server will start as well).
 
-### Create your first project
+### 6. Create your first project
 See the next article
