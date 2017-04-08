@@ -17,7 +17,7 @@ Download `Devserver` from the website : [download](http://www.easyphp.org/easyph
 
 ### Start HTTP Server
 Two ways : 
-* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under "HTTP SERVER" click on <kbd>start</kbd>
+* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **HTTP SERVER** click on <kbd>start</kbd>
 <p align="center"><img src="http://www.easyphp.org/documentation/getting-started_05.png"></p>
 
 * if you don't need to open the Dashboard, click on <kbd>Servers</kbd> > <kbd>Start / Restart HTTP Server</kbd> or <kbd>Start / Restart All Servers</kbd> (with this option the database server will start as well).
@@ -26,8 +26,8 @@ Two ways :
 
 ### Start Database Server
 Two ways : 
-* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kdb> and under "DB SERVER" click on <kbd>start</kbd>
-* if you don't need to open the Dashboard, click on "Servers" > "Start / Restart Database Server" or "Start / Restart All Servers" (with this option the http server will start as well).
+* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **DB SERVER** click on <kbd>start</kbd>
+* if you don't need to open the Dashboard, click on <kbd>Servers</kbd> > <kbd>Start / Restart Database Server</kbd> or <kbd>Start / Restart All Servers</kbd> (with this option the http server will start as well).
 
 ### Create your first project
 See the next article
