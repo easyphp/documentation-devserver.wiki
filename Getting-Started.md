@@ -26,7 +26,7 @@ Two ways :
 
 ### 5. Start Database Server
 Two ways : 
-* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **DB SERVER** click on <kbd>start</kbd>
+* right/left-click on the icon in the Notification Area, click on <kbd>Open Dashboard</kbd> and under **DATABASE SERVER** click on <kbd>start</kbd>
 * if you don't need to open the Dashboard, click on <kbd>Servers</kbd> > <kbd>Start / Restart Database Server</kbd> or <kbd>Start / Restart All Servers</kbd> (with this option the http server will start as well).
 
 ### 6. Create your first project
