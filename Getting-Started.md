@@ -9,7 +9,7 @@ Download `Devserver` : [<img src="http://www.easyphp.org/documentation/download.
 
 ### 3. Post install
 * a shortcut to `Devserver` is created on your desktop <img src="http://www.easyphp.org/documentation/getting-started_01.png" align="middle">
-* use this shortcut to launch `Devserver` (or go to the install folder and click on "run-devserver.exe")
+* use this shortcut to launch `Devserver` (or go to the install folder and click on <kbd>run-devserver.exe</kbd>)
 * when `Devserver` is launched, an icon appears in the [Notification Area](https://en.wikipedia.org/wiki/Notification_area) (next to the clock) - if you don't see the icon, click on <kbd>Show hidden icons</kbd> and move the icon next to the clock.
 * a right/left-click gives access to various menus
 
