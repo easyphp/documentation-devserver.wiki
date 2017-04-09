@@ -9,12 +9,13 @@
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_06.png"></p>
 When you left or right click on the icon a main menu with several items and sub menus appears.
 
-<kbd>Open Dashboard</kbd> : open the Dashboard
-<kbd>Servers</kbd> : sub menu with servers controls
-<kbd>Support</kbd> : link to `Devserver` [support page](http://www.easyphp.org/support.php)  
-<kbd>Tools</kbd> : sub menu with Tools
-<kbd>Exit</kbd> : close the servers and `Devserver`
+* <kbd>Open Dashboard</kbd> : open the Dashboard
+* <kbd>Servers</kbd> : sub menu with servers controls
+* <kbd>Support</kbd> : link to `Devserver` [support page](http://www.easyphp.org/support.php)  
+* <kbd>Tools</kbd> : sub menu with Tools
+* <kbd>Exit</kbd> : close the servers and `Devserver`
 
+### 2. Sub menu Servers
 
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_03.png"></p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_04.png"></p>
