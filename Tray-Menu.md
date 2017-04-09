@@ -18,6 +18,7 @@ When you left or right click on the icon a main menu with several items and subm
 ### 2. Submenu 'Servers'
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_03.png"></p>
 When you start / restart / stop a server wait a bit before next action. The process takes a few seconds.
+
 * <kbd>Start / Restart All Servers</kbd> : start / restart HTTP and Database servers with the last configuration
 * <kbd>Stop All Servers</kbd> : close HTTP and Database servers
 * <kbd>Start / Restart HTTP Server</kbd> : start / restart HTTP server with the last configuration
@@ -27,6 +28,9 @@ When you start / restart / stop a server wait a bit before next action. The proc
 
 ### 3. Submenu 'Tools'
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_04.png"></p>
+* <kbd>Open Ports Controller</kbd> : open a tool that displays the list of all currently opened TCP and UDP ports on your local computer.
+* <kbd>Open Process Explorer</kbd> : open a process management and diagnostic utility - check / suspend / kill processes
+* <kbd>Kill Processes</kbd> : submenu 'Kill Processes'
 
 ### 4. Sub-submenu 'Kill Processes'
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_05.png"></p>
