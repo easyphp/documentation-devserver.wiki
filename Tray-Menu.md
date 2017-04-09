@@ -28,6 +28,7 @@ When you start / restart / stop a server wait a bit before next action. The proc
 
 ### 3. Submenu 'Tools'
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_04.png"></p>
+
 * <kbd>Open Ports Controller</kbd> : open a tool that displays the list of all currently opened TCP and UDP ports on your local computer.
 * <kbd>Open Process Explorer</kbd> : open a process management and diagnostic utility - check / suspend / kill processes
 * <kbd>Kill Processes</kbd> : submenu 'Kill Processes'
