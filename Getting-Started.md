@@ -32,6 +32,8 @@ Two ways :
 ### 6. Create your first project
 See the next article
 
-{Title:Getting Started}
-{Description:A quick tutorial about how to install EasyPHP Devserver and start / restart / stop the HTTP server and Database server}
-{Keywords:devserver,http server,database server}
+[DATA]
+[Title:Getting Started]
+[Description:A quick tutorial about how to install EasyPHP Devserver and start / restart / stop the HTTP server and Database server]
+[Keywords:devserver,http server,database server]
+[/DATA]
