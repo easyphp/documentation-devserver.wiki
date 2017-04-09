@@ -36,7 +36,7 @@ When you start / restart / stop a server wait a bit before next action. The proc
 ### 4. Sub-submenu 'Kill Processes'
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/tray-menu_05.png"></p>
 
-DANGER ZONE : Kill a process if you are really stuck. Killing a database server process can corrupt your files.
+**Danger zone** : Kill a process if you are really stuck. Killing a database server process can corrupt your files.
 
 * <kbd>Kill HTTP Server Process</kbd> : kill your HTTP server
 * <kbd>Kill Database Server Process</kbd> : kill your Database server
