@@ -42,3 +42,8 @@ When you start / restart / stop a server wait a bit before next action. The proc
 * <kbd>Kill Database Server Process</kbd> : kill your Database server
 * <kbd>Kill All Processes</kbd> : kill your HTTP and Database servers
 
+[WSMETA]
+[Title:Tray Menu]
+[Description:A presentation of the tray menu and submenus]
+[Keywords:devserver,dashboard,tray, tray menu]
+[/WSMETA]
