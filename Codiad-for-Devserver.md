@@ -10,7 +10,7 @@ Requirement: **Devserver**
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
 ### Codiad features
-Codiad was built with simplicity in mind, allowing for fast, interactive development without the massive overhead of some of the larger desktop editors. That being said even users of IDE’s such as Eclipse, NetBeans and Aptana are finding Codiad’s simplicity to be a huge benefit. While simplicity was key, we didn’t skimp on features and have a team of dedicated developer actively adding more.
+Codiad was built with simplicity in mind, allowing for fast, interactive development without the massive overhead of some of the larger desktop editors. That being said even users of IDE's such as Eclipse, NetBeans and Aptana are finding Codiad's simplicity to be a huge benefit. While simplicity was key, we didn't skimp on features and have a team of dedicated developer actively adding more.
 * Support for 40+ languages
 * Plugin Library
 * Error checking & notifications
