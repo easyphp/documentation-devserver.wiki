@@ -41,3 +41,9 @@ _Source : [codiad.com](http://codiad.com/)_
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codiad-for-devserver_06.png"></p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codiad-for-devserver_07.png"></p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codiad-for-devserver_08.png"></p>
+
+[WSMETA]
+[Title:Codiad for Devserver]
+[Description:A quick tutorial about the code editor Codiad module for Devserver]
+[Keywords:codiad,editor,codeeditor,code,web-based IDE,code highlighting,highlighting,devserver]
+[/WSMETA]
