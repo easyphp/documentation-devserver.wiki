@@ -40,4 +40,4 @@ You can change the name of your Virtual Host, change the directory location or c
 
 **Reminder** : if the name of your Virtual Hosts is an internet address, this address will redirected to your local computer. Not to internet.
 
-[WSMETA] [Title:Virutal Hosts Manager for Devserver] [Description:A quick tutorial about the Virtual Hosts Manager module for Devserver] [Keywords:virutal hosts,host,http,apache,httpserver,server] [/WSMETA]
+[WSMETA] [Title:Virtual Hosts Manager for Devserver] [Description:A quick tutorial about the Virtual Hosts Manager module for Devserver. Add, modify, delete, activate/deactivate Virtual Hosts with this module.] [Keywords:virutal hosts,host,http,apache,httpserver,server] [/WSMETA]
