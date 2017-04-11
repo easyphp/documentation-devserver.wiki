@@ -1,4 +1,4 @@
-## Xdebug for Devserver
+## Xdebug Manager for Devserver
 
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/xdebug-for-devserver_01.png"></p>
 
@@ -21,3 +21,9 @@ Requirement: **Devserver**
 
 ### Start / Stop Profiler
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/xdebug-for-devserver_07.png"></p>
+
+[WSMETA]
+[Title:Xdebug Manager for Devserver]
+[Description:A quick tutorial about the Xdebug Manager module for Devserver]
+[Keywords:xdebug,php,trace,profiler,devserver]
+[/WSMETA]
