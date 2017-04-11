@@ -39,3 +39,5 @@ You can activate / deactivate a Virtual Host anytime. Deactivating a Virtual Hos
 You can change the name of your Virtual Host, change the directory location or change the parameters.
 
 **Reminder** : if the name of your Virtual Hosts is an internet address, this address will redirected to your local computer. Not to internet.
+
+[WSMETA] [Title:Virutal Hosts Manager for Devserver] [Description:A quick tutorial about the Virtual Hosts Manager module for Devserver] [Keywords:virutal hosts,host,http,apache,httpserver,server] [/WSMETA]
