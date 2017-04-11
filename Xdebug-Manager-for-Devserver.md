@@ -6,7 +6,7 @@ Type: **module**
 
 Requirement: **Devserver**
 
-### Download Xdebug Manager
+### Download Xdebug Manager for Devserver
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
 ### Dashboard & Xdebug Manager
