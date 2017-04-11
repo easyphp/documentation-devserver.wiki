@@ -6,6 +6,9 @@ Type: **module**
 
 Requirement: **Devserver**
 
+### Download Xdebug Manager
+[<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
+
 ### Dashboard & Xdebug Manager
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/xdebug-manager-for-devserver_02.png"></p>
 
