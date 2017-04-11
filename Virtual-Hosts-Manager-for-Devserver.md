@@ -6,34 +6,34 @@ Type: **module**
 
 Requirement: **Devserver**
 
-### Download Vistural Hosts Manager for Devserver
+### 1. Download Vistural Hosts Manager for Devserver
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
-### Dashboard & Virtual Hosts Manager
+### 2. Dashboard & Virtual Hosts Manager
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_02.png"></p>
 
-### Module Virtual Hosts Manager
+### 3. Module Virtual Hosts Manager
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_03.png"></p>
 
-### Add a Virtual Host
+### 4. Add a Virtual Host
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_04.png"></p>
 
 You can keep the parameters by default or use the “expert mode” to tune your Virtual Host.
 
-### Virtual Hosts list and options
+### 5. Virtual Hosts list and options
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_05.png"></p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_06.png"></p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_07.png"></p>
 
-### Activate / Deactivate a Virtual Host
+### 6. Activate / Deactivate a Virtual Host
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_08.png"></p>
 
 You can activate / deactivate a Virtual Host anytime. Deactivating a Virtual Hosts can be useful, especially if the Virtual Host name has the appearance of an internet address.
 
-### Delete a Virtual Host
+### 7. Delete a Virtual Host
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_09.png"></p>
 
-### Modify a Virtual Host
+### 8. Modify a Virtual Host
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_10.png"></p>
 
 You can change the name of your Virtual Host, change the directory location or change the parameters.
