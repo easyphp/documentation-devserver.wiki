@@ -13,4 +13,4 @@ If you have created "Working Directories" don't touch your files, you just have 
 In your previous installation, open "PhpMyAdmin" and click on <kbd>Export</kbd>. In your new installation, open "PhpMyAdmin" and click on <kbd>Import</kbd>.
 
 ### 4. Component and modules
-Download compatibles components and modules and install them.
+Download compatible components and modules and install them.
