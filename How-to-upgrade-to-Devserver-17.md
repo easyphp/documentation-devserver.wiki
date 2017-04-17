@@ -1,7 +1,7 @@
 ## How to upgrade to Devserver 17
 
 ### 1. Installation
-You can keep your previous installation or do a backup. `Devserver` doesn't install anything on your system or in the registry. So, if you want to remove your previous installation you can just remove it (that's why it's portable and easy to use) or back it up somewhere else.
+You can keep your previous installation or do a backup. `Devserver` doesn't install anything on your system or in the registry. So, if you want to remove your previous installation you can just remove the folder (that's why it's portable and easy to use) or back it up somewhere else.
 
 Install `Devserver` 17 in another folder (the default one proposed, for example) or on a portable drive (USB drive, hard drive, memory card...) .
 
