@@ -6,7 +6,7 @@ You can keep your previous installation or do a backup. `Devserver` doesn't inst
 Install `Devserver` 17 in another folder (the default one proposed, for example) or on a portable drive (USB drive, hard drive, memory card...) .
 
 ### 2. Files
-If you put your files in "Portable Directory" (_<your-installation-folder>\eds-www_ for example), copy and paste them in your new "Portable Directory".
+If you put your files in "Portable Directory" (<_your-installation-folder_>_\eds-www_ for example), copy and paste them in your new "Portable Directory".
 If you have created "Working Directories" don't touch your files, you just have to recreate your "Working Directories" by clicking on <kbd>add directory</kbd>.
 
 ### 3. Databases
