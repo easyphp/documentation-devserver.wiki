@@ -14,3 +14,9 @@ In your previous installation, open "PhpMyAdmin" and click on <kbd>Export</kbd>.
 
 ### 4. Component and modules
 Download compatible components and modules and install them.
+
+[WSMETA]
+[Title:How to upgrade to Devserver 17]
+[Description:Upgrade your Devserver to a newer version]
+[Keywords:devserver, php, server, windows]
+[/WSMETA]
