@@ -63,3 +63,9 @@ The current date is Sunday April 2, 2017
 
 ### 4. Reminder
 Devserver is not designed to be used as a production server, but as developing server to test your pages offline before moving them on the hosting server. Indeed, Apache for Windows is a test version, and is not guaranteed for an optimal operation (reliability, load rising, ...) contrary to Unix/Linux based platforms.
+
+[WSMETA]
+[Title:Setup your environment]
+[Description:Setup your environment and create your first page]
+[Keywords:devserver,code editor, notepadplusplus, sblime text, atom, php, server, windows]
+[/WSMETA]
