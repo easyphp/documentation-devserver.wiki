@@ -1,6 +1,7 @@
 ### FIRST STEPS
 * [Getting Started](https://github.com/easyphp/documentation-devserver/wiki/Getting-Started)
 * [Setup your environment](https://github.com/easyphp/documentation-devserver/wiki/setup-your-environment)
+* [Tray Menu](https://github.com/easyphp/documentation-devserver/wiki/tray-Menu)
 
 ### HOWTOS
 * [How to uninstall Devserver](https://github.com/easyphp/documentation-devserver/wiki/How-to-uninstall-Devserver)
