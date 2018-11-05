@@ -27,7 +27,11 @@ You can "sniff" all files included in your "Portable Directory", "Aliases" or "V
 **Report**
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_06.png"></p>
 
-### 6. Uninstall
+### 6. Screencast
+[<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_07.png"></p>](https://www.youtube.com/watch?v=i-FZE7XZTKc)
+
+
+### 7. Uninstall
 Easy : delete the module folder.
 
 [WSMETA] [Title:Code Sniffer for Devserver] [Description:A quick tutorial about the Code Sniffer module for Devserver. Code Sniffer is the PHP Code Sniffer tool integration. This tool helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to
