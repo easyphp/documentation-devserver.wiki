@@ -14,6 +14,7 @@ Code Sniffer is the [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSnif
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_02.png"></p>
 
 ### 3. Module Code Sniffer
+You can "sniff" all files included in your "Portable Directory", "Aliases" or "Virtual Hosts".
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_03.png"></p>
 
 ### 4. Navigate
