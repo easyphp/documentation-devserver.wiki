@@ -12,7 +12,7 @@ detect violations of a defined coding standard
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
 ### 2. Dashboard & Code Sniffer
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_02.png"></p>
+<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-manager-for-devserver_02.png"></p>
 
 ### 3. Module Code Sniffer
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/virtual-hosts-manager-for-devserver_03.png"></p>
