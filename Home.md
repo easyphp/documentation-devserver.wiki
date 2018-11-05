@@ -8,6 +8,7 @@
 * [How to upgrade to Devserver 17](https://github.com/easyphp/documentation-devserver/wiki/How-to-upgrade-to-Devserver-17)
 
 ### ARTICLES
+* [Code Sniffer for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Code-Sniffer-for-Devserver)
 * [Virtual Hosts Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Virtual-Hosts-Manager-for-Devserver)
 * [Xdebug Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Xdebug-Manager-for-Devserver)
 * [Codiad for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Codiad-for-Devserver)
