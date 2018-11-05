@@ -21,9 +21,10 @@ You can "sniff" all files included in your "Portable Directory", "Aliases" or "V
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_04.png"></p>
 
 ### 5. Sniff
-## Select a standard
+**Select a standard**
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_05.png"></p>
-## Report
+
+**Report**
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_06.png"></p>
 
 ### 6. Uninstall
