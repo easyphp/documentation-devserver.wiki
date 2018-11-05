@@ -7,7 +7,8 @@ Type: **module**
 Requirement: **Devserver**
 
 ### 1. Code Sniffer for Devserver
-Code Sniffer is the [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) tool integration. This tool helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to detect violations of a defined coding standard.
+This module is a [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) version for Devserver. Code Sniffer helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to detect violations of a defined coding standard. Standards supported : PEAR, PHPCS, PSR1, PSR2, Squiz and Zend.
+
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
 ### 2. Dashboard & Code Sniffer
