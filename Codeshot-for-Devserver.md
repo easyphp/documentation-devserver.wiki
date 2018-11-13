@@ -7,7 +7,7 @@ Type: **module**
 Requirement: **Devserver**
 
 ### 1. Codeshot for Devserver
-With Codeshot you can create nice pictures of your source code. Caodeshot is fully customizable : width, theme, mode, font size...
+With Codeshot you can create nice pictures of your source code. Codeshot is fully customizable : width, theme, mode, font size...
 
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
@@ -47,5 +47,4 @@ Right click on the picture and "Save image as..."
 ### 7. Uninstall
 Easy : delete the module folder.
 
-[WSMETA] [Title:Code Sniffer for Devserver] [Description:A quick tutorial about the Code Sniffer module for Devserver. Code Sniffer is the PHP Code Sniffer tool integration. This tool helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to
-detect violations of a defined coding standard.] [Keywords:php,codesniffer,phpcodesniffer,php_codesniffer,coding standard,code-style,coding-style,coding style,javascript,css,wamp] [/WSMETA]
+[WSMETA] [Title:Codeshot for Devserver] [Description:Create nice pictures of your source code. Codeshot is fully customizable : width, theme, mode, font size....] [Keywords:source code,code,php,css,javascript,markdown,xml,md,ini,conf,scrennshot,shot,wamp] [/WSMETA]
