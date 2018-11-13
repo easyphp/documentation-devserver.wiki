@@ -29,11 +29,11 @@ You can convert your source code to picture with all source code included in you
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codeshot-for-devserver_06.png"></p>
 
 **Languages**
-The language is automatically selected but you can still change it. More than 150 languages.
+<p>The language is automatically selected but you can still change it. More than 150 languages.</p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codeshot-for-devserver_07.png"></p>
 
 **Themes**
-Select your preferred theme. More than 35 themes.
+<p>Select your preferred theme. More than 35 themes.</p>
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/codeshot-for-devserver_08.png"></p>
 
 ### 6. Save the picture
