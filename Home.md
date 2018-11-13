@@ -9,6 +9,7 @@
 
 ### ARTICLES
 * [Code Sniffer for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Code-Sniffer-for-Devserver)
+* [Codeshot for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Codeshot-for-Devserver)
 * [Virtual Hosts Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Virtual-Hosts-Manager-for-Devserver)
 * [Xdebug Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Xdebug-Manager-for-Devserver)
 * [Codiad for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Codiad-for-Devserver)
