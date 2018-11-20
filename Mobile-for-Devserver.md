@@ -18,6 +18,7 @@ With the module "Mobile", you can test your code on your mobile phone / tablet a
 To activate the module, you have to start the HTTP Server first.
 
 Once activated:
+- connect your computer and your mobile on the same wifi network
 - select your working directory or virtual host (if any)
 - click on "start"
 - on your mobile, open a browser
