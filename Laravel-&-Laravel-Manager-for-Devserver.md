@@ -11,17 +11,20 @@ This module installs Laravel and Laravel Manager.
 
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
+### 2. Laravel & Laravel Manager module
+Once installed, you will find a new Laravel folder (you can move and/or rename this folder) in your "eds-www" folder and a "Laravel Manager" in your modules list. 
+
+<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
+
 ### 2. Laravel Framework
-This module installs at once a Laravel distribution.
+This module installs at once a Laravel project.
 
 "Laravel is a free, open-source PHP web framework, created by Taylor Otwell and intended for the development of web applications following the model–view–controller (MVC) architectural pattern and based on Symfony" [... more](https://en.wikipedia.org/wiki/Laravel)
+
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_02.png"></p>
 
 ### 3. Laravel Manager
 This module installs as well Laravel Manager. Laravel Manager lists automatically all Laravel projects present in your folders. With Laravel Manager you can manage all your Laravel projects from one page, open the "Command Window" of each project, browse the files, open your Laravel websites and check the "Useful Artisan Commands".
-
-**Devserver modules**
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
 
 #### 1. Laravel Manager module
 Manage all your Laravel projects.
