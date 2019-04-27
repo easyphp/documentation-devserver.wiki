@@ -4,7 +4,7 @@
 
 Type: **module**
 
-Requirement: **Devserver**
+Requirement: [**Devserver**](https://www.easyphp.org/easyphp-devserver.php)
 
 ### 1. Download
 This module installs Laravel and Laravel Manager.
@@ -32,19 +32,8 @@ This module installs as well Laravel Manager. With Laravel Manager you can manag
 #### 3. Laravel & Artisan
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_06.png"></p>
 
-### 5. Sniff
-**Select a standard**
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_05.png"></p>
 
-**Report**
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_06.png"></p>
+### 4. Uninstall
+Easy : delete the module folder. That's it!
 
-### 6. Screencast
-[<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_07.png"></p>](https://www.youtube.com/watch?v=i-FZE7XZTKc)
-
-
-### 7. Uninstall
-Easy : delete the module folder.
-
-[WSMETA] [Title:Code Sniffer for Devserver] [Description:A quick tutorial about the Code Sniffer module for Devserver. Code Sniffer is the PHP Code Sniffer tool integration. This tool helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to
-detect violations of a defined coding standard.] [Keywords:php,codesniffer,phpcodesniffer,php_codesniffer,coding standard,code-style,coding-style,coding style,javascript,css,wamp] [/WSMETA]
+[WSMETA] [Title:Laravel & Laravel Manager for Devserver] [Description: This module installs at once a new Laravel distribution and Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page, open the "Command Window" of each project, browse the files, open your Laravel website and check the "Useful Artisan Commands".] [Keywords:laravel, php,framework, web framework, symfony, open-source] [/WSMETA]
