@@ -1,6 +1,6 @@
 ## Code Sniffer for Devserver
 
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_01.png"></p>
+<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_01.png"></p>
 
 Type: **module**
 
