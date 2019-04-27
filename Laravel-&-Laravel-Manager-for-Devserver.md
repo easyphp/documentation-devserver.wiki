@@ -17,7 +17,7 @@ Once installed, you will find a new Laravel folder (you can move and/or rename t
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
 
 ### 3. Laravel Framework
-This module installs at once a Laravel project.
+This module installs at once a fresh Laravel project.
 
 "Laravel is a free, open-source PHP web framework, created by Taylor Otwell and intended for the development of web applications following the model–view–controller (MVC) architectural pattern and based on Symfony" [... more](https://en.wikipedia.org/wiki/Laravel)
 
