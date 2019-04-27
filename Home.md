@@ -8,7 +8,7 @@
 * [How to upgrade to Devserver 17](https://github.com/easyphp/documentation-devserver/wiki/How-to-upgrade-to-Devserver-17)
 
 ### ARTICLES
-* [Laravel & Laravel Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/laravel-for-Devserver)
+* [Laravel & Laravel Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Laravel-&-Laravel-Manager-for-Devserver)
 * [Code Sniffer for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Code-Sniffer-for-Devserver)
 * [Codeshot for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Codeshot-for-Devserver)
 * [Virtual Hosts Manager for Devserver](https://github.com/easyphp/documentation-devserver/wiki/Virtual-Hosts-Manager-for-Devserver)
