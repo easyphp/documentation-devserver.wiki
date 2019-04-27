@@ -18,22 +18,26 @@ This module installs at once a Laravel distribution.
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_02.png"></p>
 
 ### 3. Laravel Manager
-This module installs as well Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page.
+This module installs as well Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page, 
+ open the "Command Window" of each project, browse the files, open your Laravel websites and check the "Useful Artisan Commands".
 
 **Devserver modules**
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
 
 #### 1. Laravel Manager module
+Manage all your Laravel projects.
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_05.png"></p>
 
 #### 2. Before using Laravel
+Configure Devserver for Laravel.
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_04.png"></p>
 
 #### 3. Laravel & Artisan
+For each project, you can automatically open its "Command Window" and use Artisan.
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_06.png"></p>
 
 
 ### 4. Uninstall
 Easy : delete the module folder. That's it!
 
-[WSMETA] [Title:Laravel & Laravel Manager for Devserver] [Description: This module installs at once a new Laravel distribution and Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page, open the "Command Window" of each project, browse the files, open your Laravel website and check the "Useful Artisan Commands".] [Keywords:laravel, php,framework, web framework, symfony, open-source] [/WSMETA]
+[WSMETA] [Title:Laravel & Laravel Manager for Devserver] [Description: This module installs at once a new Laravel distribution and Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page, open the "Command Window" of each project, browse the files, open your Laravel websites and check the "Useful Artisan Commands".] [Keywords:laravel, php,framework, web framework, symfony, open-source] [/WSMETA]
