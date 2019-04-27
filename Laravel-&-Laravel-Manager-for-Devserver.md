@@ -1,4 +1,4 @@
-## Code Sniffer for Devserver
+## Laravel & Laravel Manager for Devserver
 
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_01.png"></p>
 
@@ -6,17 +6,20 @@ Type: **module**
 
 Requirement: **Devserver**
 
-### 1. Code Sniffer for Devserver
-This module is a [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) version for Devserver. Code Sniffer helps you to have a code clean, consistent and easy to read and maintain in order to reduce bugs and prevent new bugs. Code Sniffer "sniffs" PHP, JavaScript and CSS files to detect violations of a defined coding standard. Standards supported : PEAR, PHPCS, PSR1, PSR2, Squiz and Zend.
+### 1. Download
+This module installs Laravel and Laravel Manager.
 
 [<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/download.png"></p>](http://warehouse.easyphp.org/)
 
-### 2. Dashboard & Code Sniffer
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_02.png"></p>
+### 2. Laravel Framework
+This module installs at once a Laravel distribution.
 
-### 3. Module Code Sniffer
-You can "sniff" all files included in your "Portable Directory", "Aliases" or "Virtual Hosts".
-<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_03.png"></p>
+"Laravel is a free, open-source PHP web framework, created by Taylor Otwell and intended for the development of web applications following the model–view–controller (MVC) architectural pattern and based on Symfony" [... more](https://en.wikipedia.org/wiki/Laravel)
+<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_02.png"></p>
+
+### 3. Laravel manager
+This module installs as weel Laravel Manager. With Laravel manager you can manage all your Laravel projects from one page. 
+<p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
 
 ### 4. Navigate
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/code-sniffer-for-devserver_04.png"></p>
