@@ -18,8 +18,7 @@ This module installs at once a Laravel distribution.
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_02.png"></p>
 
 ### 3. Laravel Manager
-This module installs as well Laravel Manager. With Laravel Manager you can manage all your Laravel projects from one page, 
- open the "Command Window" of each project, browse the files, open your Laravel websites and check the "Useful Artisan Commands".
+This module installs as well Laravel Manager. Laravel Manager lists automatically all Laravel projects present in your folders. With Laravel Manager you can manage all your Laravel projects from one page, open the "Command Window" of each project, browse the files, open your Laravel websites and check the "Useful Artisan Commands".
 
 **Devserver modules**
 <p align="center"><img src="http://www.easyphp.org/documentation/devserver/img/laravel-for-devserver_03.png"></p>
